@@ -21,7 +21,6 @@ builder.Services.AddScoped<IMemberRepository, MemberRepository>();
 //Services
 builder.Services.AddScoped<IBookService, BookService>();
 builder.Services.AddScoped<IMemberService, MemberService>();
-
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddControllers();

@@ -12,7 +12,7 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace LibraryManagementAPI.Migrations
 {
     [DbContext(typeof(LibraryDbContext))]
-    [Migration("20260520135117_InitialCreate")]
+    [Migration("20260520144153_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
