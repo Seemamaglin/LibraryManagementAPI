@@ -123,3 +123,4 @@
 /Users/seemamaglin/Documents/Genspark-assignments/LibraryManagementAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/seemamaglin/Documents/Genspark-assignments/LibraryManagementAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/seemamaglin/Documents/Genspark-assignments/LibraryManagementAPI/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/seemamaglin/Documents/Genspark-assignments/LibraryManagementAPI/obj/Debug/net10.0/LibraryManagementAPI.sourcelink.json
